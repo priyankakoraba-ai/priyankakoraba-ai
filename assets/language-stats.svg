@@ -5,37 +5,37 @@
   <g>
       <text x="24" y="71" fill="#1f2328" font-size="13">C++</text>
       <rect x="150" y="58" width="500" height="16" rx="8" fill="#eaeef2"/>
-      <rect x="150" y="58" width="196.03131623588314" height="16" rx="8" fill="#3572A5"/>
-      <text x="675" y="71" fill="#57606a" font-size="13">39.2%</text>
+      <rect x="150" y="58" width="190.31768359772147" height="16" rx="8" fill="#3572A5"/>
+      <text x="675" y="71" fill="#57606a" font-size="13">38.1%</text>
     </g><g>
       <text x="24" y="99" fill="#1f2328" font-size="13">HTML</text>
       <rect x="150" y="86" width="500" height="16" rx="8" fill="#eaeef2"/>
-      <rect x="150" y="86" width="91.1011250461746" height="16" rx="8" fill="#f1e05a"/>
-      <text x="675" y="99" fill="#57606a" font-size="13">18.2%</text>
+      <rect x="150" y="86" width="88.44584337265496" height="16" rx="8" fill="#f1e05a"/>
+      <text x="675" y="99" fill="#57606a" font-size="13">17.7%</text>
     </g><g>
       <text x="24" y="127" fill="#1f2328" font-size="13">Python</text>
       <rect x="150" y="114" width="500" height="16" rx="8" fill="#eaeef2"/>
-      <rect x="150" y="114" width="81.77475406426069" height="16" rx="8" fill="#e34c26"/>
-      <text x="675" y="127" fill="#57606a" font-size="13">16.4%</text>
+      <rect x="150" y="114" width="79.3913037422877" height="16" rx="8" fill="#e34c26"/>
+      <text x="675" y="127" fill="#57606a" font-size="13">15.9%</text>
     </g><g>
       <text x="24" y="155" fill="#1f2328" font-size="13">CSS</text>
       <rect x="150" y="142" width="500" height="16" rx="8" fill="#eaeef2"/>
-      <rect x="150" y="142" width="80.59304314769057" height="16" rx="8" fill="#563d7c"/>
-      <text x="675" y="155" fill="#57606a" font-size="13">16.1%</text>
+      <rect x="150" y="142" width="78.24403559839" height="16" rx="8" fill="#563d7c"/>
+      <text x="675" y="155" fill="#57606a" font-size="13">15.6%</text>
     </g><g>
       <text x="24" y="183" fill="#1f2328" font-size="13">JavaScript</text>
       <rect x="150" y="170" width="500" height="16" rx="8" fill="#eaeef2"/>
-      <rect x="150" y="170" width="22.87569979163155" height="16" rx="8" fill="#b07219"/>
-      <text x="675" y="183" fill="#57606a" font-size="13">4.6%</text>
+      <rect x="150" y="170" width="36.782217517861866" height="16" rx="8" fill="#b07219"/>
+      <text x="675" y="183" fill="#57606a" font-size="13">7.4%</text>
     </g><g>
       <text x="24" y="211" fill="#1f2328" font-size="13">Shell</text>
       <rect x="150" y="198" width="500" height="16" rx="8" fill="#eaeef2"/>
-      <rect x="150" y="198" width="18.650948775790525" height="16" rx="8" fill="#89e051"/>
-      <text x="675" y="211" fill="#57606a" font-size="13">3.7%</text>
+      <rect x="150" y="198" width="18.107338337906157" height="16" rx="8" fill="#89e051"/>
+      <text x="675" y="211" fill="#57606a" font-size="13">3.6%</text>
     </g><g>
       <text x="24" y="239" fill="#1f2328" font-size="13">C#</text>
       <rect x="150" y="226" width="500" height="16" rx="8" fill="#eaeef2"/>
-      <rect x="150" y="226" width="8.973112938568963" height="16" rx="8" fill="#178600"/>
-      <text x="675" y="239" fill="#57606a" font-size="13">1.8%</text>
+      <rect x="150" y="226" width="8.711577833177811" height="16" rx="8" fill="#178600"/>
+      <text x="675" y="239" fill="#57606a" font-size="13">1.7%</text>
     </g>
 </svg>

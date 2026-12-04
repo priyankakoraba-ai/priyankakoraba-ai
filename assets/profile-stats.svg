@@ -6,7 +6,7 @@
   <g>
       <rect x="20" y="48" width="185" height="112" rx="10" fill="#ffffff" stroke="#d0d7de"/>
       <text x="36" y="82" fill="#57606a" font-size="14">Contributions (1 year)</text>
-      <text x="36" y="126" fill="#1f2328" font-size="30" font-weight="700">159</text>
+      <text x="36" y="126" fill="#1f2328" font-size="30" font-weight="700">160</text>
     </g><g>
       <rect x="225" y="48" width="185" height="112" rx="10" fill="#ffffff" stroke="#d0d7de"/>
       <text x="241" y="82" fill="#57606a" font-size="14">Public repositories</text>
