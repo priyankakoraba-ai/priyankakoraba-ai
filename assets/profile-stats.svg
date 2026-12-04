@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="180" viewBox="0 0 840 180" role="img" aria-labelledby="title description">
+  <title id="title">GitHub profile statistics for priyankakoraba-ai</title>
+  <desc id="description">Public repositories, stars, followers, and contributions in the past year.</desc>
+  <rect width="840" height="180" rx="12" fill="#f6f8fa"/>
+  <text x="20" y="30" fill="#1f2328" font-size="16" font-weight="600">GitHub profile statistics</text>
+  <g>
+      <rect x="20" y="48" width="185" height="112" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+      <text x="36" y="82" fill="#57606a" font-size="14">Contributions (1 year)</text>
+      <text x="36" y="126" fill="#1f2328" font-size="30" font-weight="700">159</text>
+    </g><g>
+      <rect x="225" y="48" width="185" height="112" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+      <text x="241" y="82" fill="#57606a" font-size="14">Public repositories</text>
+      <text x="241" y="126" fill="#1f2328" font-size="30" font-weight="700">13</text>
+    </g><g>
+      <rect x="430" y="48" width="185" height="112" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+      <text x="446" y="82" fill="#57606a" font-size="14">Stars earned</text>
+      <text x="446" y="126" fill="#1f2328" font-size="30" font-weight="700">4</text>
+    </g><g>
+      <rect x="635" y="48" width="185" height="112" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+      <text x="651" y="82" fill="#57606a" font-size="14">Followers</text>
+      <text x="651" y="126" fill="#1f2328" font-size="30" font-weight="700">1</text>
+    </g>
+</svg>

@@ -48,13 +48,18 @@ A collaborative machine-learning web project for exploring academic performance 
 
 ## 📊 GitHub Activity
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=priyankakoraba-ai&show_icons=true&theme=default" alt="Priyanka's GitHub stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=priyankakoraba-ai&theme=default" alt="Priyanka's GitHub streak" />
-</div>
+These graphics refresh daily from public GitHub profile data.
+
+<p align="center">
+  <img src="./assets/profile-stats.svg" alt="Priyanka's GitHub stats" />
+</p>
+
+<p align="center">
+  <img src="./assets/contribution-history.svg" alt="Priyanka's GitHub contribution history over the past year" />
+</p>
 
 ## 💻 Programming Languages Across Repositories
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyankakoraba-ai&layout=compact&langs_count=10&theme=default" alt="Most-used programming languages across Priyanka's public repositories" />
+  <img src="./assets/language-stats.svg" alt="Most-used programming languages across Priyanka's public repositories" />
 </div>
