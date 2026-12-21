@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Priyanka Koraba 👋
+# Hi, I'm Priyanka 👋
 
 **B.Tech AI & Data Science ’30 | GitHub Foundations Certified**
 
